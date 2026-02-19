@@ -1,0 +1,47 @@
+h1{
+    background-color: cadetblue;
+    color: black;
+    padding: 20px;
+    border: 10px;
+    margin: 30px;
+    border-style: solid;
+
+
+}
+h2{
+    color: blueviolet;
+}
+p{
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    color: burlywood;
+    margin: 20px;
+    padding: 20px;
+    border: 10px;
+    border-style: dashed ;
+    border-color: darkkhaki;
+
+}
+img{
+    width: 250px;
+    height: 270px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
